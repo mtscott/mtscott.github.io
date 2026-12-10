@@ -57,11 +57,17 @@ body {
 
   <article>
     <h1>Talks and Presentations</h1>
-    <!---<h3> Invited Talks</h3>
+    <h3> Invited Talks</h3>
       <ul>
-      </ul>--->
+      <li> 2026 - 10: <a href = "https://sites.tufts.edu/appliedmathseminar/"> "Curvature, Noise, and Subspace Overlap: A Matrix-Analytic View of Preconditioned SGD", </a> Tufts University, Computational and Applied Math Seminar, 2026. (Host: <a href = "https://elizabethnewman.owlstown.net/" target = "_blank">Elizabeth Newman</a>) <!---[<a href = "" target = "_blank">pdf</a>]--->
+        </li> 
+      </ul>
     <h3> Contributed Talks</h3>
       <ul>
+        <li> 2026 - 11: <a href = "https://www.siam.org/conferences-events/siam-conferences/mds26/"> "Low-Rank Preconditioned SGD in Practice: Subspace Overlap, Horizon-Aware Damping, and Exact Active-Space Comparison", </a> SIAM Mathematics of Data Science (MDS), 2026. <!---[<a href = "" target = "_blank">pdf</a>]--->
+        </li> 
+        <li> 2026 - 9: <a href = "https://mfem.org/workshop/"> "Accelerating Multigrid Prolongation via Bipartite Graph Attention Networks", </a> MFEM Community Workshop, Georgia Institute of Technology, Atlanta, GA, 2026. [<a href = "files/ScottGNNProlongator.pdf" target = "_blank">pdf</a>]
+        </li> 
         <li> 2026 - 8: <a href = "https://sites.google.com/view/nesectionsiam/annual-meeting/conference-details"> "Experiment Constrained Subset Selection based on Randomized QR with Column Pivoting:A Tensor Product Framework", </a> 1st Annual SIAM NE Section Meeting, UMass Dartmouth, 2026. [<a href = "files/BSSPwQRCP_SIAMNE26.pdf" target = "_blank">pdf</a>]
         </li> 
         <li> 2026 - 6: <a href = "https://coloradoconference.github.io/2026/"> "What makes a Good Preconditioner for Data Science?", </a> Colorado Conference on Iterative and Multigrid Methods. [<a href = "files/WMAGPFDS_Copper26.pdf" target = "_blank">pdf</a>]
@@ -70,9 +76,9 @@ body {
         </li> 
         <li> 2026 - 5: <a href = "https://ilas2026.math.vt.edu/index.html"> "Block Subset Selection based on Randomized QR with Column Pivoting: A Tensor Product Framework", </a> 27th Conference of the International Linear Algebra Society, Virginia Tech, 2026. [<a href = "files/BSSPwQRCP_ILAS26.pdf" target = "_blank">pdf</a>]
         </li> 
-        <li> 2026 - 4: <a href = "https://www.math.emory.edu/~yxi26/ACM26/program.html"> "What Makes a Good Preconditioner for Data Science?", </a> Southeast Applied and Computational Math Student Workshop, Emory University, 2026. <!--[<a href = "JMM2023.pdf"> pdf </a>]-->
+        <li> 2026 - 4: <a href = "https://www.math.emory.edu/~yxi26/ACM26/program.html"> "What Makes a Good Preconditioner for Data Science?", </a> Southeast Applied and Computational Math Student Workshop, Emory University, 2026. [<a href = "files/WMAGPFDS_ACM26.pdf">pdf</a>]
         </li> 
-        <li> 2025 - 3: <a href = "https://webhome.auburn.edu/~tzh0059/2025ACMworkshop.html"> "Preconditioning Stochastic Gradient Descent: Theoretical Guarantees and Novel Frameworks", </a> Atlanta SIAM Student Conference, Georgia Institute of Technology, 2025. <!--[<a href = "JMM2023.pdf"> pdf </a>]-->
+        <li> 2025 - 3: <a href = "https://webhome.auburn.edu/~tzh0059/2025ACMworkshop.html"> "Preconditioning Stochastic Gradient Descent: Theoretical Guarantees and Novel Frameworks", </a> Atlanta SIAM Student Conference, Georgia Institute of Technology, 2025. [<a href = "files/PSGD_ACM25.pdf"> pdf </a>]
         </li> 
         <li> 2023 - 11: <a href = "https://www.math.purdue.edu/~xiaj/FastSolvers2023/index.html"> "Constructing Hierarchical Matrices through Recursive Tensor Decompositions", </a> Conference on Fast Direct Solvers, Purdue University, 2023. [<a href = "files/JMM2023.pdf" target = "_blank">pdf</a>]
         </li>
@@ -88,6 +94,7 @@ body {
       </ul>
     <h3> Student Seminars </h3>
       <ul>
+        <li> 2026 - 09: UMN NA Seminar - Accelerating TPUs with Ozaki Schemes [<a  href = "files/UMN_NA_ozakiSchemes.pdf" target="_blank">pdf</a>]</li>
         <li> 2026 - 02: UMN NA Seminar - Generalizable Preconditioners [<a  href = "files/genPrecondUMNSeminar2026.pdf" target="_blank">pdf</a>]</li>
         <li> 2025 - 11: UMN NA Seminar - Introduction to RMT [<a  href = "files/rmtUMNSeminar2025.pdf" target="_blank">pdf</a>]</li>
         <li> 2025 - 02: DISC - SpecQTT [<a  href = "files/HaarMeasure.pdf" target="_blank">pdf</a>]</li>

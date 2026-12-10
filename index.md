@@ -66,15 +66,14 @@ body {
   <h3>
     <u>Upcoming Travels</u>
   </h3>
-  
   <p>
-    MFEM Community Workshop, Atlanta, GA (September 22-25, 2026)
-  </p>
-  <p>
-    SIAM Mathematics of Data Science 2026, Salt Lake City, UT (November 16–20, 2026)
+    Joint Mathematics Meetings (JMM) 2027, Chicago, IL (January 12-15, 2027)
   </p>
   <p>
     SIAM  Conference on Computational Science and Engineering 2027, Pittsburgh, PA (February 22–26, 2027)
+  </p>
+  <p>
+    <a href="https://sites.google.com/site/emorysiamchapter/2027-georgia-siam-student-chapter-conference?authuser=0" target="_blank"> Georgia SIAM Student Chapter Conference 2027</a>, Atlanta, GA (March 20, 2027)
   </p>
   <p>
     Numerical Linear Algebra in the Era of AI Workshop, ICERM, Providence, RI (May 17-21, 2026)
@@ -100,7 +99,7 @@ body {
 </section>
 
 <footer>
-  Last Updated: September 10, 2026
+  Last Updated: December 10, 2026
 </footer>
 
 </body>
