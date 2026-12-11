@@ -72,6 +72,10 @@ body {
     <ol>
       <li><u>M.T. Scott</u>, T. Xu, Z. Tang, A. Pichette-Emmons, Q. Ye, Y. Saad, Y. Xi, "Design Criteria for SGD Preconditioners: Local Conditioning, Noise Floors, and Basin Stability"  [<a href = "https://arxiv.org/abs/2511.19716" target = "blank">arXiv</a>] [<a href = "https://openreview.net/forum?id=vo8FOBt6f6" target = "blank">openReview</a>] [<a href = "https://youtu.be/jaQe_zAi1Gs" target = "blank">video</a>] </li>
     </ol>
+    <h3> Submitted/ Preprints </h3>
+    <ol>
+      <li>J. Haddock, R. Murray, <u>M.T. Scott</u>, "Block Column Subset Selection: Understanding Greedy Volume Pivoting"  [<a href = "https://arxiv.org/abs/2612.15880" target = "blank">arXiv</a>]</li>
+    </ol>
     <h3> Theses </h3>
     <ol>
       <li><i>Master's Thesis:</i><b> A Tale of Two Tensors: Using Hierarchical and Block Low Rank to Make Preconditioners and Save Storage</b> [<a href = "files/MTScottThesis.pdf" target = "blank">pdf</a>] <br>

@@ -85,13 +85,14 @@ body {
     </table>
     <h2> Conferences, Workshops, and Talks</h2>
     <p> For a complete list of talks/presentations, please see  <a href="/talks.html">Talks</a> page.</p>
-    <!--<h4> Invited Talks </h4>
+    <h4> Invited Talks </h4>
     <ul>
-      <li>"Discovering Hierarchical Matrix Structure Through Recursive Tensor Decomposition," Joint Mathematics Meetings, 2023, Boston, MA.</li>
-      <li>"It's Tensor Time!: A computational Framework for Analyzing Structured Matrices," Tufts Monday Math Meetings, 2022, Medford, MA.</li>
-    </ul>-->
+      <li>"Curvature, Noise, and Subspace Overlap: A Matrix-Analytic View of Preconditioned SGD, 2026, Medford, MA (Host: <a href = "https://elizabethnewman.owlstown.net/" target = "_blank">Elizabeth Newman</a>).</li>
+    </ul>
     <h4> Workshops and Conferences Attended </h4>
     <ul>
+      <li>"SIAM Mathematics of Data Science (MDS), 2026", Salt Lake City, UT, USA, November 16–20, 2026.</li>
+      <li>"MFEM Community Workshop, 2026", Atlanta, GA, USA, September 22-25, 2026.</li>
       <li>"SIAM NE Section First annual meeting", UMass Dartmouth, USA, August 21-22, 2026.</li>
       <li>"41st Colorado Conference On Iterative and Multigrid Methods 2026", Colorado Univesity, Boulder, USA, June 21-26, 2026.</li>
       <li>"Preconditioning for Scientific and Industrial Applications 2026", ICMS, Edinburgh, Scotland, UK, May 27-29,2026.</li>
@@ -118,6 +119,7 @@ body {
     <ul>
       <li>Instructor</li>
       <ul>
+        <li>Math 210 - Advanced Calculus (Calculus III) (Spring 2027)</li>
         <li>Math 190 - Mathematics of Sustainability (Spring 2026)</li>
         <li>Math 111 - Calculus I (Fall 2025)</li>
       </ul>
